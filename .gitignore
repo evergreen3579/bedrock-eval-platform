@@ -10,3 +10,14 @@ frontend/dist/
 # Environment variables
 .env
 backend/.env
+.env.*
+!.env.example
+
+# Secrets / keys
+*.pem
+
+# Personal notes
+*.local.md
+
+# Logs
+*.log
